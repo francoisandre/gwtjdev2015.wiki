@@ -19,6 +19,8 @@ Ainsi, par exemple, la norme HTML5 permet d'utiliser des applications Web sans �
 ### Qu'est ce que GWT ?
 Ecrire une application Ajaxifiée à partir de rien est une tâche complexe. Ainsi plusieurs framework sont apparus pour faciliter cette opération, chacun ayant sa propre vision. Par exemple on peut citer AngularJS également présenté lors des JDEV et bien sûr GWT.
  
-GWT propose une stratégie assez différente des autres framework. Il propose que toute l'application soit codée uniquement en langage Java. 
+GWT présente une stratégie assez différente des autres frameworks. Il propose que toute l'application soit codée uniquement en langage **Java**. Au compilateur Java traditionnel, GWT adjoint un compilateur Java vers Javascript. Ainsi toute la partie cliente va être traduite automatiquement en javascript.
 
-Son idée forte est de proposer qu'il complète le compilateur Ja
+### Est-ce que GWT est compliqué ?
+
+### Dois-je l'utiliser dans mon application ?
