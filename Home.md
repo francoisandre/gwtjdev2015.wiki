@@ -12,7 +12,7 @@ Une application Ajaxifiée est une application Web qui suit les principes de la 
 
 Cette philosophie s'oppose aux anciennes applications où la plupart des actions de l'utilisateur menaient à un envoi de requête au serveur et un rafraîchissement complet de la page au sein du navigateur.
 
-### Pourquoi les applications Ajaxifiées sont populaires ?
+### Pourquoi les applications Ajaxifiées sont-elles populaires ?
 Les navigateurs modernes implémentent désormais d'une manière plus fiable les normes HTML5/CSS3/Javascript. Ceci permet d'envisager techniquement de concevoir des applications reposant fortement sur ces briques logicielles et étant utilisables quasiment sur tous les supports (ordinateur, téléphone, tablette...). 
 
 La mise en oeuvre d'AJAX permet d'une part d'obtenir des applications plus ergonomiques pour l'utilisateur mais permet également d'obtenir des fonctionnalités nouvelles sans installer de composants spécifiques. 
