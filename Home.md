@@ -24,16 +24,24 @@ GWT présente une stratégie assez différente des autres frameworks. Il propose
 ### Quels sont les avantages de GWT ?
 
 ### Est-ce-que GWT est compliqué ?
-GWT comporte une certaine difficulté d'acquisition : 
+GWT comporte une certaine difficulté d'apprentissage : 
 
 * D'une part **si vous n'êtes pas développeur Java**, il y aura le coût d'apprentissage de ce langage, de ses classes de bases (List, Map, ...), de la programmation objet.
 * D'autre part **si vous êtes habitué à la cinématique traditionnelles des applications JSP, PHP**... il y aura une phase d'apprentissage pour s'adapter à la philosophie des applications Ajax.
 
-Par contre **si vous êtes développeur Java** et si par exemple vous avez fait du SWING, GWT va vous sembler très naturel, vous allez pouvoir réutiliser vos classes, vos outils, vos processus de développement quasiment sans modifications.
-
-Cette 
-
-
-Si vous n'êtes pas un développeur Java, 
+Par contre **si vous êtes développeur Java** et si par exemple vous avez fait du SWING, GWT va vous sembler très naturel, vous allez pouvoir réutiliser et partager vos classes, vos outils, vos processus de développement quasiment sans modifications.
 
 ### Dois-je l'utiliser dans mon application ?
+Du fait de la phase d'apprentissage qu'implique GWT il peut sembler moins adapté que certains frameworks qui vous permettront d'avoir des résultats plus rapidement.
+
+Par contre la force de GWT devient très nette sur le moyen et long terme car il permet un code plus structuré et donc plus facilement maintenable et évolutif. Il est donc particulièrement adapté aux projets de taille conséquente.
+
+Parmi les critères qui plaident en faveur de l’utilisation de GWT sont les suivants : 
+
+* L'application que vous souhaitez réaliser est assez conséquente (plus de 10 pages) et/ou comporte des composants complexes.
+* Vous voulez un framework qui structure votre code et le rend donc maintenable et evolutif
+* Vous voulez partager du code entre la partie cliente et la partie java
+* Vous souhaitez limiter le nombre de technologie 
+* Vous voulez ajouter une interface web Ajaxisée à une application se basant déjà sur des technologies Java
+* Vous voulez mettre en place toute une famille d'applications qui vont partager des objets en les enrichissant localement
+* Vous avez déjà réalisé des applications en GWT
