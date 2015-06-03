@@ -17,7 +17,8 @@ La mise en oeuvre d'AJAX permet d'une part d'obtenir des applications plus ergon
 Ainsi, par exemple, la norme HTML5 permet d'utiliser des applications Web sans être connecté à Internet et de stocker localement des informations. Elle constitue une solution idéale à la problématique de la mobilité.  
 
 ### Qu'est ce que GWT ?
-Plusieurs framework existent 
-GWT est un framework de développement d'applications Web Ajaxifiées. Ce genre d'applications utilise fortement 
+Ecrire une application Ajaxifiée à partir de rien est une tâche complexe. Ainsi plusieurs framework sont apparus pour faciliter cette opération, chacun ayant sa propre vision. Par exemple on peut citer AngularJS également présenté lors des JDEV et bien sûr GWT.
+ 
+GWT propose une stratégie assez différente des autres framework. Il propose que toute l'application soit codée uniquement en langage Java. 
 
 Son idée forte est de proposer qu'il complète le compilateur Ja
