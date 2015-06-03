@@ -1,3 +1,6 @@
+**# CECI EST UN BROUILLON !!!**
+
+
 # Atelier T7.A2 - JDEV 2015
 
 En guise d'introduction au TP, quelques questions/réponses pour se faire une première idée de GWT.
