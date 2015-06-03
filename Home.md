@@ -21,6 +21,19 @@ Ecrire une application Ajaxifiée à partir de rien est une tâche complexe. Ain
  
 GWT présente une stratégie assez différente des autres frameworks. Il propose que toute l'application soit codée uniquement en langage **Java**. Au compilateur Java traditionnel, GWT adjoint un compilateur Java vers Javascript. Ainsi toute la partie cliente va être traduite automatiquement en javascript.
 
-### Est-ce que GWT est compliqué ?
+### Quels sont les avantages de GWT ?
+
+### Est-ce-que GWT est compliqué ?
+GWT comporte une certaine difficulté d'acquisition : 
+
+* D'une part **si vous n'êtes pas développeur Java**, il y aura le coût d'apprentissage de ce langage, de ses classes de bases (List, Map, ...), de la programmation objet.
+* D'autre part **si vous êtes habitué à la cinématique traditionnelles des applications JSP, PHP**... il y aura une phase d'apprentissage pour s'adapter à la philosophie des applications Ajax.
+
+Par contre **si vous êtes développeur Java** et si par exemple vous avez fait du SWING, GWT va vous sembler très naturel, vous allez pouvoir réutiliser vos classes, vos outils, vos processus de développement quasiment sans modifications.
+
+Cette 
+
+
+Si vous n'êtes pas un développeur Java, 
 
 ### Dois-je l'utiliser dans mon application ?
